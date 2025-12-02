@@ -1,0 +1,127 @@
+ @font-face {
+    font-family: nazi;
+    font-weight: 200;
+    src: url(./../fonts/BNazaninRegular.ttf);
+    
+ }
+  @font-face {
+    font-family: nazi;
+    font-weight: 400;
+    src: url(./../fonts/BNazaninBold.ttf);
+    
+ }
+ * {
+     box-sizing: border-box;
+     color: #333;
+     font-family: nazi;
+     font-weight: 200;
+ }
+
+ body {
+     margin: 0;
+
+ }
+
+ .container {
+     width: 100%;
+     padding: 0px 60px;
+ }
+
+ ul {
+     list-style: none;
+     margin: 0px;
+     padding: 0px;
+ }
+
+ a {
+     text-decoration: none;
+ }
+
+ .header {
+     width: 100%;
+     height: 65px;
+     background-color: #fff;
+     box-shadow: 0px 1px 2px #bbb;
+ }
+
+ .header_logo {
+     float: right;
+     padding-top: 5px;
+ }
+
+ .header_logo img {
+
+     width: 50px;
+     height: auto;
+     margin: 8px;
+ }
+
+ .header_nav {
+     float: right;
+     margin-right: 30px;
+ }
+
+ .header_nav li {
+     display: block;
+     padding: 23px 10px;
+     float: right;
+ }
+
+ .login_btn {
+     background-color: #0080FF;
+     color: #fff;
+     border: none;
+     padding: 9px 12px;
+     margin: 16px 0;
+     border-radius: 3px;
+     cursor: pointer;
+     outline: none;
+ }
+
+ /* page_intro */
+ .page_intro {
+     width: 100%;
+     height: auto;
+     background: #68e8db;
+     background: linear-gradient(90deg, rgba(104, 232, 219, 1) 1%, rgba(20, 157, 255, 1) 57%, rgba(0, 212, 255, 1) 100%);
+     padding: 50px 0;
+
+ }
+
+ .page_intro_right {
+     width: 50%;
+     height: auto;
+     float: right;
+     text-align: right;
+ }
+  .page_intro_right h1 {
+     color: #fff;
+     font-size: 70px;
+ }
+  .page_intro_right_btns {
+     margin: 0 auto;
+     width: 300px;
+ }
+
+ .page_intro_right_btn {
+     color: #fff;
+     background-color: transparent;
+     border: 2px solid #fff;
+     width: 120px;
+     font-size: 20px;
+     padding: 10px;
+     border-radius: 5px;
+     float: right;
+     margin-left: 8px;
+ }
+
+ .page_intro_left{
+     width: 50%;
+     height: auto;
+ }
+
+ .page_intro_left img{
+     width: 50%;
+     height: auto;
+
+ }
