@@ -1,15 +1,18 @@
  @font-face {
-    font-family: nazi;
-    font-weight: 200;
-    src: url(./../fonts/BNazaninRegular.ttf);
-    
+     font-family: nazi;
+     font-weight: 200;
+     src: url(./../fonts/BNazaninRegular.ttf),
+         url(./../fonts/BNazaninBold.ttf);
+
  }
-  @font-face {
-    font-family: nazi;
-    font-weight: 400;
-    src: url(./../fonts/BNazaninBold.ttf);
-    
+
+ @font-face {
+     font-family: nazi;
+     font-weight: 400;
+     src: url(./../fonts/BNazaninBold.ttf);
+
  }
+
  * {
      box-sizing: border-box;
      color: #333;
@@ -84,8 +87,8 @@
      height: auto;
      background: #68e8db;
      background: linear-gradient(90deg, rgba(104, 232, 219, 1) 1%, rgba(20, 157, 255, 1) 57%, rgba(0, 212, 255, 1) 100%);
-     padding: 50px 0;
-
+     padding: 50px 0 80px 0;
+     /* پایین بیشتر بشه */
  }
 
  .page_intro_right {
@@ -94,13 +97,25 @@
      float: right;
      text-align: right;
  }
-  .page_intro_right h1 {
+
+ .page_intro_right h1 {
      color: #fff;
-     font-size: 70px;
+     margin: 0 0;
+     font-size: 50px;
+     font-weight: 400;
+
  }
-  .page_intro_right_btns {
+
+ .page_intro_right_btns {
      margin: 0 auto;
-     width: 300px;
+     margin-top: 70px;
+     width: 100px;
+     display: flex;
+     gap: 10px;
+     /* فاصله بین دکمه‌ها */
+     justify-content: center;
+     /* وسط‌چین */
+
  }
 
  .page_intro_right_btn {
@@ -113,14 +128,19 @@
      border-radius: 5px;
      float: right;
      margin-left: 8px;
+
+     float: none;
+     /* مهم */
+     flex-shrink: 0;
+     /* خیلی مهم – نذار بزرگ یا کوچک بشه */
  }
 
- .page_intro_left{
+ .page_intro_left {
      width: 50%;
      height: auto;
  }
 
- .page_intro_left img{
+ .page_intro_left img {
      width: 50%;
      height: auto;
 
