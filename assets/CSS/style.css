@@ -18,17 +18,85 @@
      color: #333;
      font-family: nazi;
      font-weight: 200;
+     margin: 0;
+     padding: 0;
  }
 
  body {
      margin: 0;
+     /* direction: rtl; */
 
  }
 
  .container {
      width: 100%;
-     padding: 0px 60px;
+     padding: 0px 55px;
  }
+
+ .container::after {
+     content: "";
+     display: block;
+     clear: both;
+ }
+
+ .col_4 {
+     width: 25%;
+     height: auto;
+     float: right;
+     padding: 15px;
+ }
+
+    .header_icon{
+                width: 16px;
+        height: 16px;
+        background-size: cover !important;
+        display: inline-block;
+        padding-top: 7px;
+        margin-right: 2px; 
+        cursor: pointer;  
+    vertical-align: -4px;
+    }
+
+
+    .drop_down_icon {
+        width: 10px;
+        height: auto;
+        background: url('../images/icons/drop_down_icon.svg') center no-repeat;
+        background-size: cover;
+        display: inline-block;
+        padding-top: 7px;
+        margin-right: 2px; 
+        cursor: pointer;      
+    }
+ .p_15 {
+     padding-left: 15px;
+     padding-right: 15px;
+ }
+
+ .haburger_Menu {
+     background-color: transparent;
+     float: right;
+     border: none;
+     display: none;
+     margin: 10px 0;
+     cursor: pointer;
+ }
+
+ .new_post_title {
+     font-size: 18px;
+     margin: 0;
+ }
+
+ .new_post_price {
+     font-size: 14px;
+     margin-left: 0;
+     color: #777;
+     text-decoration: line-through;
+ }
+
+
+
+
 
  ul {
      list-style: none;
@@ -47,6 +115,7 @@
      box-shadow: 0px 1px 2px #bbb;
  }
 
+
  .header_logo {
      float: right;
      padding-top: 5px;
@@ -60,15 +129,90 @@
  }
 
  .header_nav {
+    
      float: right;
      margin-right: 30px;
  }
 
- .header_nav li {
-     display: block;
-     padding: 23px 10px;
+
+
+
+
+  .header_nav > li  {
+     display: inline-block;
+     padding: 21px 10px;
      float: right;
+     position: relative;
  }
+ .drop_down_menu{
+    position: absolute;
+    background-color: #fff;
+    width: 150px;
+    height: auto;
+    top: 100%;
+    right: 20px;
+    box-shadow: 0px 2px 3px #777;
+ }
+ .drop_down_0{
+    position: relative;
+
+ }
+.drop_down_menu_0{
+    position: absolute;
+    background-color: #fff;
+    width: 150px;
+    height: auto;
+    top: 100%;
+    right: 20px;
+    box-shadow: 0px 2px 3px #777;
+   
+}
+ .drop_down_0 .drop_down_menu_0{
+    display: none;
+ }
+ .drop_down_0:hover  .drop_down_menu_0{
+    display: block;
+ }
+
+
+
+ .drop_down .drop_down_menu{
+    display: none;
+ }
+ .drop_down:hover  .drop_down_menu{
+    display: block;
+ }
+
+     .drop_down_menu_0 li{
+        font-size: 16px;
+        padding: 10px;
+        direction: rtl;
+    }
+    .drop_down_menu_0 li :hover{
+        background-color: #eee;
+    }
+
+        .drop_down_menu_0 li a {
+    display: block;
+}
+
+    .drop_down_menu li{
+        font-size: 16px;
+        padding: 10px;
+        direction: rtl;
+    }
+    .drop_down_menu li :hover{
+        background-color: #eee;
+    }
+
+        .drop_down_menu li a {
+    display: block;
+}
+  .header_nav li span {
+cursor: pointer;
+
+ }
+
 
  .login_btn {
      background-color: #0080FF;
@@ -79,6 +223,7 @@
      border-radius: 3px;
      cursor: pointer;
      outline: none;
+     float: left;
  }
 
  /* page_intro */
@@ -101,7 +246,7 @@
  .page_intro_right h1 {
      color: #fff;
      margin: 0 0;
-     font-size: 50px;
+     font-size: 60px;
      font-weight: 400;
 
  }
@@ -128,7 +273,7 @@
      border-radius: 5px;
      float: right;
      margin-left: 8px;
-
+     cursor: pointer;
      float: none;
      /* مهم */
      flex-shrink: 0;
@@ -143,5 +288,362 @@
  .page_intro_left img {
      width: 50%;
      height: auto;
+ }
 
+
+
+ .new_post_card {
+
+     width: 100%;
+     height: 335px;
+     box-shadow: 0px 1px 3px #bbb;
+     background-color: fff;
+ }
+
+ .new_post_h2 {
+     direction: rtl;
+     padding: 0 15px;
+     font-size: 20px;
+     font-weight: 400;
+     margin: 20px 0;
+
+ }
+
+ .new_post_pic {
+     width: 100%;
+     height: 250px;
+
+ }
+
+ .new_post_pic img {
+     width: 100%;
+     height: 100%;
+
+ }
+
+ .new_post_body {
+     direction: rtl;
+     padding: 10px;
+ }
+
+ .new_post_title {
+     margin: 0;
+     float: right;
+     font-weight: 400;
+     font-size: 18px;
+
+ }
+
+ .new_post_price {
+     margin: 0;
+     float: left;
+     color: #777;
+     font-size: 14px;
+     margin-top: 8px;
+     text-decoration: line-through;
+ }
+
+ .new_post_discription {
+     margin: 0;
+     float: right;
+     font-size: 16px;
+
+
+
+ }
+
+ .new_post_price_off {
+     margin-right: 0px;
+     float: left;
+     font-size: 16px;
+
+ }
+
+
+ .home_ad {
+     padding-top: 40px;
+ }
+
+ .home_ad_right {
+     width: 75%;
+     height: 300px;
+     float: right;
+     padding: 15px;
+ }
+
+ .home_ad_right img {
+     width: 100%;
+     height: 100%;
+     border-radius: 10px;
+ }
+
+ .home_ad_left {
+     width: 25%;
+     height: 300px;
+     float: left;
+     padding: 15px;
+ }
+
+ .home_ad_left img {
+     width: 103%;
+     height: 103%;
+ }
+
+ .most_sales h2 {
+     text-align: right;
+     /* متن رو ببر سمت راست کانتینر */
+     direction: rtl;
+     /* جهت نوشتار فارسی */
+     margin-bottom: 20px;
+     /* اگر فاصله خواستی */
+     font-size: 20px;
+     font-weight: 400;
+ }
+
+ .most_sales {
+     background-color: #D9F1FF;
+     padding: 30px 0;
+ }
+
+ .most_sales_item {
+
+     float: right;
+     width: calc(100% /3);
+     height: 350;
+     padding: 15px;
+ }
+
+
+
+ .why_us {
+     padding: 30px 0;
+ }
+
+ .why_us_card {
+     width: 100%;
+     height: auto;
+     text-align: center;
+
+ }
+
+ .why_us_card img {
+     width: 40%;
+     height: auto;
+     margin-bottom: 10px;
+ }
+
+ .why_us_card h4 {
+     font-weight: 400;
+     font-size: 16px;
+     margin-bottom: 5px;
+
+ }
+
+ .why_us_card p {
+     color: #777;
+     font-size: 14px;
+ }
+
+ /* footer */
+ .main_footer {
+     width: 100%;
+     height: auto;
+     background-color: #333;
+    padding: 20px 0;
+    }
+
+ .main_footer_f_l {
+     width: 30%;
+     height: auto;
+     float: right;
+     padding: 15px;
+     text-align: right;
+
+ }
+
+ .main_footer_mid {
+     width: 20%;
+     height: auto;
+     float: right;
+     padding: 15px;
+     text-align: right;
+     padding-top: 20px;
+
+ }
+
+ .main_footer_card h4 {
+     font-size: 18px;
+     font-weight: 400;
+     color: #fff;
+     margin-bottom: 10px;
+ }
+
+ .main_footer_card p {
+     font-size: 16px;
+     font-weight: 200;
+     color: #fff;
+ }
+
+ .main_footer_card ul li {
+     margin-bottom: 3px;
+ }
+
+ .main_footer_card ul li a {
+     font-size: 16px;
+     font-weight: 200;
+     color: #fff;
+ }
+
+ .main_footer_card ul li span {
+     font-size: 16px;
+     font-weight: 200;
+     color: #fff;
+ }
+
+ .main_footer_card_namad img {
+     width: 100px;
+     height: 120px;
+
+ }
+ .footer_line{
+    border-color: #7f7f7f;
+
+ }
+ .under_footer{
+        text-align: right;
+        padding-top: 20px;
+
+   
+ }
+ .under_footer p{
+color: #fff;
+padding-right: 20px;
+font-size: 16px;
+display: inline-block;
+ }
+
+ .footer_social_item{
+    float: left;
+
+ }
+ .footer_social_item img{
+    width: 75px;
+    height: auto;
+    margin:3px;
+    margin-bottom:15px;
+ }
+
+
+ @media screen and (max-width:1150px) {
+     .col_4 {
+         width: 50%;
+     }
+
+     .container {
+         padding: 0 200px;
+     }
+
+     .home_ad_left {
+         display: none;
+     }
+
+     .home_ad_right {
+         width: 100%;
+     }
+
+     .most_sales_item {
+         width: 50%;
+     }
+
+     .why_us_item {
+         width: 50%;
+     }
+
+     .main_footer_f_l {
+         width: 50%;
+
+     }
+
+     .main_footer_mid {
+         width: 50%;
+     }
+
+
+ }
+
+ @media screen and (max-width:950px) {
+
+     .container {
+         padding: 0 60px;
+     }
+
+     .new_post_discription {
+         float: right;
+         margin-left: 20px;
+     }
+          .page_intro_left{
+        display: none;
+     }
+     .page_intro_right{
+        width: 100%;
+        text-align: center;
+     }
+     .page_intro_right br{
+        display: none;
+        
+     }
+ }
+
+ @media screen and (max-width:670px) {
+     .col_4 {
+         width: 100%;
+     }
+
+     .header nav {
+         display: none;
+     }
+
+     .header_logo {
+         display: none;
+     }
+
+     .haburger_Menu {
+         display: inline-block;
+     }
+
+     .home_ad_left {
+         display: inline-block;
+         width: 100%;
+     }
+
+     .most_sales_item {
+         width: 100%;
+     }
+
+     .col_4 {
+         width: 100%;
+     }
+
+     .main_footer_f_l {
+         width: 100%;
+
+     }
+
+     .main_footer_mid {
+         width: 100%;
+     }
+
+ }
+
+ @media screen and (max-width:400px) {
+     .container {
+         padding: 0 20px;
+     }
+
+ }
+
+ @media screen and (max-width:850px) {
+     .new_post_discription {
+         padding-left: 20px;
+     }
  }
